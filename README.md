@@ -3,12 +3,11 @@
 Я начинающий разработчик. Пишу на C++, C#, Java.
 
 ## 🛠 Стек
-- C++ / C# / Java
-- SQL / PostgreSQL
+- C++, Java, C#, PostgreSQL, Git, CMak
 - Git / CMake
 
 ## 📌 Проекты
-- [DataValidator](https://github.com/ItzDdwq/DataValidator) - валидатор данных
+- [Qbit Simulator](https://github.com/ItzDdwq/Qbit-Simulator) - симулятор кубитов
 - [Noctis](https://github.com/ItzDdwq/Noctis) - форк телеграма
 - [ItzDdwq](https://github.com/ItzDdwq/ItzDdwq) - мой [сайт](http://itzddwq.l.cd) и readme
 
