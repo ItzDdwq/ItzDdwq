@@ -1,10 +1,9 @@
 # Приувет
 
-Я начинающий разработчик. Пишу на C++, C#, Java.
+Я начинающий разработчик. Пишу на C++ и Verilog.
 
 ## 🛠 Стек
-- C++, Java, C#, PostgreSQL, Git, CMak
-- Git / CMake
+- C++, Verilog, Java, C#, PostgreSQL, Git
 
 ## 📌 Проекты
 - [Qbit Simulator](https://github.com/ItzDdwq/Qbit-Simulator) - симулятор кубитов
