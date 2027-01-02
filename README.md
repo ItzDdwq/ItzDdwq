@@ -7,6 +7,7 @@ send me message in telegram.
 - [Telegram](https://t.me/ItzDdwq) 
 - [Telegram Channel](https://t.me/AgUe_Aiagy) 
 - [Discord](https://discord.com/users/1063011644957007955)
+- [Discord Channel](https://discord.gg/VWad2z5cTS)
 - [Twitch](https://twitch.tv/itzddwq)
 
 ## Projects
